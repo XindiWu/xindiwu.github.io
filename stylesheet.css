@@ -201,3 +201,25 @@ a.award-link:hover {
 .authors-toggle[open] .show-less {
   display: inline;
 }
+/* Research summary fold (phones only) */
+details.research-fold > summary {
+  display: none;
+}
+@media (max-width: 700px) {
+  details.research-fold > summary {
+    display: block;
+    list-style: none;
+    cursor: pointer;
+    margin: 1em 0;
+  }
+  details.research-fold > summary::-webkit-details-marker {
+    display: none;
+  }
+  details.research-fold[open] > summary {
+    display: none;
+  }
+  details.research-fold .more {
+    color: #1772d0;
+    white-space: nowrap;
+  }
+}

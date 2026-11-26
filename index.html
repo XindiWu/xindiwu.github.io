@@ -38,6 +38,8 @@
               I completed my B.S. in Computer Science from Xi'an Jiaotong University (<a href="https://en.wikipedia.org/wiki/Special_Class_for_the_Gifted_Young">Honors Youth Program</a>).</p>
             </div>
             <div>
+              <details class="research-fold" open>
+                <summary>My research focuses on data for efficient world models and multimodal machine learning. <span class="more">Read more &#9662;</span></summary>
               <p>My research focuses on data for efficient world models and multimodal machine learning, developing data-centric approaches that trace model performance back to training data composition and introduce data-driven capabilities to build more scalable and capable multimodal systems. My work spans three areas:</p>
               <ul>
                 <li><b>Tracing model behavior back to training data</b>
@@ -57,6 +59,7 @@
                   </ul>
                 </li>
               </ul>
+              </details>
             </div>
 
             <div>
@@ -1166,6 +1169,12 @@
       </td>
     </tr>
   </tbody></table>
+<script>
+  // Fold the research summary on narrow screens; tap to expand.
+  if (window.matchMedia('(max-width: 700px)').matches) {
+    document.querySelectorAll('details.research-fold').forEach(function (d) { d.removeAttribute('open'); });
+  }
+</script>
 </body>
 
 </html>
