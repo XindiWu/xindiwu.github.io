@@ -201,3 +201,26 @@ a.award-link:hover {
 .authors-toggle[open] .show-less {
   display: inline;
 }
+/* Research areas panel */
+ul.research-areas {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+}
+ul.research-areas li.area {
+  border-left: 4px solid var(--area-accent);
+  background: var(--area-tint);
+  border-radius: 6px;
+  padding: 8px 12px 8px 14px;
+  margin-bottom: 8px;
+}
+ul.research-areas li.area > b {
+  color: var(--area-accent);
+}
+ul.research-areas li.area ul {
+  margin: 4px 0 0 0;
+  padding-left: 20px;
+}
+ul.research-areas li.area-1 { --area-accent: #3b6ea8; --area-tint: #eef4fb; }
+ul.research-areas li.area-2 { --area-accent: #2f8577; --area-tint: #ebf6f3; }
+ul.research-areas li.area-3 { --area-accent: #a8641c; --area-tint: #fcf4e8; }
