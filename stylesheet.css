@@ -223,3 +223,18 @@ details.research-fold > summary {
     white-space: nowrap;
   }
 }
+
+.job-market {
+  background: #dcd8e7;
+  color: #2f3645;
+  font-weight: 600;
+  padding: 14px 18px;
+  border-radius: 10px;
+}
+.job-market a { color: #1a5fb4; }
+
+.research-fold ul { line-height: 1.35; padding-left: 18px; margin: 6px 0; }
+.research-fold > ul > li { margin-bottom: 6px; }
+.research-fold > ul > li > ul { margin-top: 2px; margin-bottom: 0; }
+.research-fold li li { margin-bottom: 2px; }
+.research-fold .cites { white-space: nowrap; }
