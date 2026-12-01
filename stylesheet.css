@@ -238,3 +238,19 @@ details.research-fold > summary {
 .research-fold > ul > li > ul { margin-top: 2px; margin-bottom: 0; }
 .research-fold li li { margin-bottom: 2px; }
 .research-fold .cites { white-space: nowrap; }
+
+/* Phone layout */
+@media (max-width: 700px) {
+  name { font-size: 30px; }
+  tr.bio-row { display: flex; flex-direction: column; }
+  tr.bio-row > td.bio-text,
+  tr.bio-row > td.bio-photo { display: block; width: auto !important; padding: 0 2.5% !important; }
+  tr.bio-row > td.bio-photo { order: -1; padding-top: 24px !important; }
+  tr.bio-row > td.bio-photo img { max-width: 180px !important; }
+  .job-market { padding: 12px 14px; }
+  .contact-links, .contact-links a { font-size: 14px !important; }
+  td[width="25%"], td[width="75%"] { display: block; width: auto; }
+  td[width="25%"] { padding: 18px 10px 4px; }
+  td[width="75%"] { padding-top: 4px; }
+  td[width="25%"] img, td[width="25%"] video { max-width: 240px !important; max-height: 150px; }
+}
