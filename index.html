@@ -37,7 +37,6 @@
               <p>Previously I was in <a href="https://www.ri.cmu.edu/education/academic-programs/master-of-science-computer-vision/">Master of Science in Computer Vision</a> at Carnegie Mellon University. I was very fortunate to be advised by Prof. <a href="http://www.cs.cmu.edu/~deva/">Deva Ramanan</a> and
                 work with Prof. <a href="https://xulabs.github.io/#aboutxu">Min Xu</a> and Prof. <a href="https://www.cs.cmu.edu/~haohanw">Haohan Wang</a> and Prof. <a href="http://www.cs.cmu.edu/~kkitani/">Kris Kitani</a>.
               I completed my B.S. in Computer Science from Xi'an Jiaotong University (<a href="https://en.wikipedia.org/wiki/Special_Class_for_the_Gifted_Young">Honors Youth Program</a>).</p>
-              <p>My work has received an <a href="https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/">Outstanding Paper Honorable Mention</a> at ICML 2026 (<a href="https://arxiv.org/abs/2601.08828">Motive</a>) and Best Paper Awards at workshops at ICML 2026 (<a href="https://research.nvidia.com/labs/sil/projects/WorldTrace/">WorldTrace</a>), ICLR 2026 (<a href="https://arxiv.org/abs/2602.16704">REFINE</a>), and ECCV 2024 (<a href="https://arxiv.org/abs/2308.07545">Vision-Language Dataset Distillation</a>). I am honored to be named among the <a href="https://risingstars.cs.washington.edu/">Rising Stars in EECS</a> (2026&ndash;2027) and the <a href="https://datascience.uchicago.edu/research/postdoctoral-programs/rising-stars/">Rising Stars in Data Science</a> (2026).</p>
             </div>
             </td>
             <td class="bio-photo" style="padding:2.5%;padding-top:90px;width:37%;vertical-align:top">
@@ -49,26 +48,32 @@
             <div>
               <details class="research-fold" open>
                 <summary>My research focuses on data for efficient world models and multimodal machine learning. <span class="more">Read more &#9662;</span></summary>
-              <p>My research focuses on data for efficient world models and multimodal machine learning, developing data-centric approaches that trace model performance back to training data composition and introduce data-driven capabilities to build more scalable and capable multimodal systems. My work spans three areas:</p>
+              <p>My research aims to <b>understand how training data shape model capabilities</b>, and to use that scientific understanding to co-design training data and models. I focus on world models, which learn to predict how an environment evolves from current observations and agent actions, yet still struggle with motion, novel concept compositions, and long-term memory. To help models <b>learn to model a dynamic world</b>, my work treats data as the source of behavior, the memory for prediction, and the structure for generalization:</p>
               <ul>
                 <li><b>Tracing model behavior back to training data</b>
                   <ul>
-                    <li>Finding which training examples drive a model's behavior, and using them to select or distill smaller training sets for video generation and vision-language models <span class="cites">(<a href="https://arxiv.org/abs/2601.08828">Motive</a>, <a href="https://arxiv.org/abs/2501.00654">ICONS</a>, <a href="https://arxiv.org/abs/2308.07545">VL Dataset Distillation</a>)</span></li>
+                    <li>Attributing motion in generated videos back to the training videos that teach it <span class="cites-wrap">(<a href="https://arxiv.org/abs/2601.08828"><b>Motive</b></a>)</span></li>
+                    <li>Data selection and dataset distillation <span class="cites-wrap">(<a href="https://arxiv.org/abs/2501.00654"><b>ICONS</b></a>, <a href="https://arxiv.org/abs/2308.07545"><b>VL Dataset Distillation</b></a>, <a href="https://arxiv.org/abs/2505.13300">DD-Ranking</a>)</span></li>
+                    <li>Lower-variance attribution and frequency signals in data <span class="cites-wrap">(<a href="https://research.nvidia.com/labs/sil/projects/CARV/">CARV</a>, <a href="https://openaccess.thecvf.com/content_CVPR_2020/html/Wang_High-Frequency_Component_Helps_Explain_the_Generalization_of_Convolutional_Neural_Networks_CVPR_2020_paper.html">High-Frequency Component</a>)</span></li>
+                  </ul>
+                </li>
+                <li><b>Remembering past context by using data as memory</b>
+                  <ul>
+                    <li>Addressable, informative memory for video world models <span class="cites-wrap">(<a href="https://research.nvidia.com/labs/sil/projects/WorldTrace/"><b>WorldTrace</b></a>)</span></li>
+                    <li>Memory that keeps past context usable over long sequences by storing history as cached latents or fast weights <span class="cites-wrap">(<a href="https://openaccess.thecvf.com/content/WACV2025/papers/Wu_Corgi_Cached_Memory_Guided_Video_Generation_WACV_2025_paper.pdf"><b>Corgi</b></a>, <a href="https://arxiv.org/abs/2602.16704"><b>REFINE</b></a>, <a href="https://arxiv.org/abs/2610.37645">Multi-State Linear Attention</a>)</span></li>
+                    <li>Using context over training priors <span class="cites-wrap">(<a href="https://arxiv.org/abs/2610.12942v1">ICL over Training Prior</a>)</span></li>
                   </ul>
                 </li>
                 <li><b>Learning the structure that predictions depend on</b>
                   <ul>
-                    <li>Compositional generation and instruction tuning <span class="cites">(<a href="https://arxiv.org/abs/2408.14339">ConceptMix</a>, <a href="https://arxiv.org/abs/2504.21850">COMPACT</a>)</span></li>
-                    <li>Synthetic data and simulation for embodied tasks <span class="cites">(<a href="https://arxiv.org/abs/2510.24078">Beyond Objects</a>, <a href="https://arxiv.org/abs/2509.22195">Actions as Language</a>, <a href="https://arxiv.org/abs/2606.03159">OmniDreams</a>)</span></li>
-                  </ul>
-                </li>
-                <li><b>Using data as memory for long-horizon prediction</b>
-                  <ul>
-                    <li>Memory that keeps past context usable over long sequences by storing history as compressed summaries, cached latents, or fast weights <span class="cites">(<a href="https://research.nvidia.com/labs/sil/projects/WorldTrace/">WorldTrace</a>, <a href="https://openaccess.thecvf.com/content/WACV2025/papers/Wu_Corgi_Cached_Memory_Guided_Video_Generation_WACV_2025_paper.pdf">Corgi</a>, <a href="https://arxiv.org/abs/2602.16704">REFINE</a>)</span></li>
+                    <li>Compositional generation and instruction tuning <span class="cites-wrap">(<a href="https://arxiv.org/abs/2408.14339"><b>ConceptMix</b></a>, <a href="https://arxiv.org/abs/2504.21850"><b>COMPACT</b></a>, <a href="https://arxiv.org/abs/2508.17298">Survey</a>)</span></li>
+                    <li>Cross-modal modeling and data generation for embodied tasks <span class="cites-wrap">(<a href="https://arxiv.org/abs/2301.04224"><b>Pix2Map</b></a>, <a href="https://arxiv.org/abs/2510.24078">Beyond Objects</a>, <a href="https://arxiv.org/abs/2509.22195">VLM2VLA</a>, <a href="https://arxiv.org/abs/2606.03159">OmniDreams</a>)</span></li>
+                    <li>Multimodal datasets and benchmarks <span class="cites-wrap">(<a href="https://ego4d-data.org/">Ego4D</a>, <a href="http://swebench.com/multimodal.html">SWE-bench Multimodal</a>, <a href="https://arxiv.org/abs/2406.18521">CharXiv</a>, <a href="https://arxiv.org/abs/2402.11111">TutorEval</a>)</span></li>
                   </ul>
                 </li>
               </ul>
               </details>
+              <p>My work has received an <a href="https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/">Outstanding Paper Honorable Mention</a> 🏆 at ICML 2026 (<a href="https://arxiv.org/abs/2601.08828">Motive</a>) and Best Paper Awards 🏅 at the ICML 2026 From Frames to Stories Workshop (<a href="https://research.nvidia.com/labs/sil/projects/WorldTrace/">WorldTrace</a>), the ICLR 2026 Workshop on Test&#8209;Time Updates (<a href="https://arxiv.org/abs/2602.16704">REFINE</a>), and the ECCV 2024 Dataset Distillation Workshop (<a href="https://arxiv.org/abs/2308.07545">Vision-Language Dataset Distillation</a>). I am honored to be named among the <a href="https://risingstars.cs.washington.edu/">Rising Stars in EECS</a> (2026&ndash;2027) and the <a href="https://datascience.uchicago.edu/research/postdoctoral-programs/rising-stars/">Rising Stars in Data Science</a> (2026). I also co-organize the <a href="https://continual-world-models-workshop.github.io/">NeurIPS 2026 Workshop on Continual World Models</a> and the <a href="https://curateddata.github.io/">Workshop on Curated Data for Efficient Learning</a> (ECCV 2026, ICCV 2025).</p>
             </div>
 
             <div>
@@ -133,7 +138,7 @@
                     <b>02/2026:</b> Released <a href="https://arxiv.org/abs/2602.16704">Reinforced Fast Weights with Next-Sequence Prediction</a> (<a href="https://github.com/princetonvisualai/ReFINE/tree/main">Code</a>).
                   </div>
                   <div class="item">
-                    <b>01/2026:</b> Our papers <a href="https://arxiv.org/abs/2504.21850">COMPACT</a> and <a href="https://arxiv.org/abs/2509.22195">Actions as Language</a> are accepted to ICLR 2026.
+                    <b>01/2026:</b> Our papers <a href="https://arxiv.org/abs/2504.21850">COMPACT</a> and <a href="https://arxiv.org/abs/2509.22195">VLM2VLA</a> are accepted to ICLR 2026.
                   </div>
                   <div class="item">
                     <b>01/2026:</b> Released <a href="https://arxiv.org/abs/2601.08828">Motion Attribution for Video Generation</a> (<a href="https://research.nvidia.com/labs/sil/projects/MOTIVE/">Website</a>).
